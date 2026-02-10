@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Learn Web – Hindi</title>
+  <link rel="stylesheet" href="css/style.css">
+  
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+  <div class="logo">LearnHub</div>
+
+  <ul class="nav-links">
+    <li><a href="index.html">Home</a></li>
+    <li><a href="courses.html">Courses</a></li>
+    <li><a href="login.html">Login</a></li>
+  </ul>
+</nav>
+
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Learn Web Development in Hindi</h1>
+    <p>HTML, CSS, JavaScript – from beginner to pro</p>
+    <a href="courses.html" class="btn">Explore Courses</a>
+  </section>
+  <!-- Featured Courses -->
+<section class="courses">
+  <h2>Featured Courses</h2>
+  <p class="section-desc">Start learning with our most popular courses</p>
+
+  <div class="course-container">
+
+    <div class="course-card">
+      <h3>HTML</h3>
+      <p>Learn how to build beautiful websites from scratch.</p>
+      <span class="level">Beginner</span>
+      <a href="course.html?course=html" class="course-btn">Start Learning</a>
+
+    </div>
+    <div class="course-card">
+      <h3>CSS</h3>
+      <p>Learn how to build beautiful websites from scratch.</p>
+      <span class="level">Beginner</span>
+      <a href="course.html?course=css" class="course-btn">Start Learning</a>
+
+    </div>
+
+    <div class="course-card">
+      <h3>JavaScript</h3>
+      <p>Master JavaScript and build interactive web apps.</p>
+      <span class="level">Intermediate</span>
+      <a href="course.html?course=javascript" class="course-btn">Start Learning</a>
+    </div>
+
+    <div class="course-card">
+      <h3>Web Projects</h3>
+      <p>Build real-world projects and improve your skills.</p>
+      <span class="level">Advanced</span>
+      <a href="course.html?course=web" class="course-btn">Start Learning</a>
+
+    </div>
+
+  </div>
+</section>
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Brand / About -->
+    <div class="footer-box">
+      <h3>LearnWeb</h3>
+      <p>Learn web development in Hindi with practical projects and easy explanations.</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-box">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Login</a></li>
+      </ul>
+    </div>
+
+    <!-- Courses -->
+    <div class="footer-box">
+      <h4>Courses</h4>
+      <ul>
+        <li><a href="#">HTML & CSS</a></li>
+        <li><a href="#">JavaScript</a></li>
+        <li><a href="#">Projects</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h4>Contact</h4>
+      <p>📧 Email: <a href="mailto:dipuk4408@gmail.com">dipuk4408@gmail.com</a></p>
+      <p>📞 Phone: <a href="tel:+919835995602">+91 98359 95602</a></p>
+    </div>
+
+    <!-- Social + Newsletter -->
+    <div class="footer-box">
+      <h4>Stay Connected</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/share/p/183r2aEvTc/" target="_blank">
+  <i class="fab fa-facebook"></i>
+</a>
+
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+       <a href="https://www.instagram.com/deepukumar__52__?igsh=MnNvOXFibXExdWdw" target="_blank">
+  <i class="fab fa-instagram"></i>
+</a>
+      </div>
+      <form class="newsletter" id="newsletterForm">
+  <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+  <button type="submit">Subscribe</button>
+</form>
+
+<p id="newsletterMsg"></p>
+
+    </div>
+
+  </div>
+
+  <!-- Footer Bottom -->
+  <div class="footer-bottom">
+    <p>© 2026 LearnWeb. All rights reserved.</p>
+  </div>
+</footer>
+
+<script>
+  const form = document.getElementById("newsletterForm");
+  const emailInput = document.getElementById("newsletterEmail");
+  const msg = document.getElementById("newsletterMsg");
+
+  form.addEventListener("submit", function(e) {
+    e.preventDefault(); // page reload stop
+
+    const email = emailInput.value.trim();
+
+    if (email === "") {
+      msg.style.color = "#ef4444";
+      msg.textContent = "Please enter a valid email!";
+      return;
+    }
+
+    // Success message
+    msg.style.color = "#22c55e";
+    msg.textContent = "Thanks for subscribing! 🎉";
+
+    emailInput.value = "";
+  });
+</script>
+<a 
+  href="https://wa.me/919835995602?text=Hello%20Deepu%20bhai,%20I%20want%20to%20know%20about%20your%20courses"
+  class="whatsapp-float"
+  target="_blank"
+>
+  <i class="fab fa-whatsapp"></i>
+</a>
+
+
+  
+
+</body>
+</html>

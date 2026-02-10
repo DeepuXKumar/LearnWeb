@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard | LearnWeb</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+    <div class="dashboard">
+<a href="profile.html">My Profile</a>
+
+  <!-- Header -->
+  <header class="dash-header">
+    <h2>Welcome, <span id="userEmail"></span> 👋</h2>
+    <button onclick="logout()" class="logout-btn">Logout</button>
+  </header>
+
+  <!-- Stats -->
+  <section class="stats">
+    <div class="stat-card">
+      <h3>4</h3>
+      <p>Courses</p>
+    </div>
+    <div class="stat-card">
+      <h3>2</h3>
+      <p>Completed</p>
+    </div>
+    <div class="stat-card">
+      <h3>40%</h3>
+      <p>Progress</p>
+    </div>
+  </section>
+<div class="search-box">
+  <input 
+    type="text" 
+    id="courseSearch" 
+    placeholder="Search courses..." 
+  />
+</div>
+<div id="recentCourseBox" class="recent-box">
+  <h3>Recently Opened</h3>
+  <p id="recentCourseText">No course opened yet</p>
+  <a id="recentCourseLink" class="course-btn" style="display:none;">
+    Continue Learning
+  </a>
+</div>
+<div class="courses-section">
+ <div class="course-card" data-name="html">
+  <h3>HTML Full Course</h3>
+  <a href="course.html?course=html">Start</a>
+</div>
+
+<div class="course-card" data-name="css">
+  <h3>CSS Mastery</h3>
+  <a href="course.html?course=css">Start</a>
+</div>
+
+<div class="course-card" data-name="javascript">
+  <h3>JavaScript Course</h3>
+  <a href="course.html?course=javascript">Start</a>
+</div>
+
+<div class="course-card" data-name="web">
+  <h3>Web Development</h3>
+  <a href="course.html?course=web">Start</a>
+</div>
+
+  </div>
+</a>
+
+  <!-- Courses -->
+  <section class="my-courses">
+    <h3>My Courses</h3>
+
+    <div class="course-grid">
+      <div class="course-card">
+        <h4>HTML & CSS</h4>
+        <p>Learn basics of web design</p>
+        <button>Continue</button>
+      </div>
+
+      <div class="course-card">
+        <h4>JavaScript</h4>
+        <p>Make websites interactive</p>
+        <button>Continue</button>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+
+  <div class="dashboard">
+    <h1>Welcome to Dashboard 🎉</h1>
+    <p id="userEmail"></p>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+<script src="dashboard.js"></script>
+</body>
+</html>

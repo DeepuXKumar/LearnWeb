@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Course Details</title>
+  <link rel="stylesheet" href="course.css" />
+</head>
+
+<body class="course-page">
+
+  <!-- ===== COURSE HERO ===== -->
+  <div class="course-hero">
+    <h1 id="courseTitle">Course Name</h1>
+    <p id="courseDesc">Course description will appear here</p>
+  </div>
+
+  <!-- ===== COURSE CONTENT ===== -->
+  <div class="course-content">
+    <h2>What you will learn</h2>
+    <ul id="courseList"></ul>
+  </div>
+
+  <!-- ===== PROGRESS SECTION ===== -->
+  <div class="progress-box">
+    <p>Progress: <strong><span id="progressPercent">0%</span></strong></p>
+
+    <div class="progress-bar">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <button id="completeBtn">Mark Lesson Complete</button>
+  </div>
+  <div class="lesson-list">
+  <h2>Lessons</h2>
+  <ul id="lessonList"></ul>
+</div>
+
+  <!-- ===== VIDEO LESSON ===== -->
+<div class="video-box">
+  <h2>Video Lesson</h2>
+
+  <iframe
+    id="courseVideo"
+    width="100%"
+    height="450"
+    src=""
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+<!-- ===== QUIZ SECTION ===== -->
+<div class="quiz-box">
+  <h2>Quiz</h2>
+
+  <p id="quizQuestion">Question will appear here</p>
+
+  <div id="quizOptions"></div>
+
+  <button id="nextQuestionBtn">Next</button>
+
+  <p id="quizResult"></p>
+</div>
+
+<!-- ===== LESSON NOTES ===== -->
+<div class="notes-box">
+  <h2>Lesson Notes</h2>
+  <div id="lessonNotes">
+    <p>Select a lesson to see notes.</p>
+  </div>
+</div>
+
+<a 
+  id="certificateBtn" 
+  href="#" 
+  style="display:none;"
+  class="btn"
+>
+  🎓 Get Certificate
+</a>
+
+  <!-- ===== BACK TO DASHBOARD ===== -->
+  <div style="text-align:center;">
+    <a href="dashboard.html">⬅ Back to Dashboard</a>
+  </div>
+
+  <script src="course.js"></script>
+</body>
+</html>
