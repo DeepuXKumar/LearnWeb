@@ -1,6 +1,6 @@
 // ================= LOGIN CHECK =================
 if (localStorage.getItem("isLoggedIn") !== "true") {
-  alert("Please login to access this course");
+  
   window.location.href = "login.html";
 }
 
